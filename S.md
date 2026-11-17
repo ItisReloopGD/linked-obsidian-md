@@ -1,1 +1,1 @@
-Reescriban las preguntas 
+Reescriban las preguntas para que sean mas facil de memorizar para ustedes o no se quien las vaya a leer, aparter para que no sea tan obvio que las saco el con ia
