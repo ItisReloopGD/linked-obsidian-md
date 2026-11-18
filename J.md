@@ -37,9 +37,22 @@ geitai
 あたたかい　（暖かい）　＝calientito
 
 きいてください＝escucha porfavor
-かいてください＝escribalo porfavor
+かいてください＝_ porfavor
 よんでください＝lealo porfavor
-3ページをあけてください＝
+3ページをあけてください＝Abre la pagina 3 porfavor
 いってください＝Dilo porfavor
 みてください＝mire porfavor
 ペッではなしてください＝en parejas porfavor
+
+まる＝verdadero
+ばつ＝falso
+
+yo tengo 5 miembros en mi familia
+わたしのかぞくわごにんです
+
+mi papa, mi mama y yo
+ちちとははとわたしです
+
+en familia y posiblemente en mas ambitos tambien
+ひとり　（一人）＝ una persona, familia de uno, individual
+ふたり　（二人）＝ dos personas, familia de dos, pareja
