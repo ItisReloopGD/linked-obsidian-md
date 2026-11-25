@@ -56,3 +56,9 @@ mi papa, mi mama y yo
 en familia y posiblemente en mas ambitos tambien
 ひとり　（一人）＝ una persona, familia de uno, individual
 ふたり　（二人）＝ dos personas, familia de dos, pareja
+
+いつもあさごはんをたべますか？
+
+なにをよくたべますか？
+
+なによくのみますか？
