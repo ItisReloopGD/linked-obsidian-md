@@ -62,3 +62,10 @@ en familia y posiblemente en mas ambitos tambien
 なにをよくたべますか？
 
 なによくのみますか？
+
+tabemasu
+nomimasu
+
+hitotsu
+futatsu
+
