@@ -1,4 +1,4 @@
-Sesentayseis
+Sesenta y seis mil
 
 
-Fünfzigtausendachthundertsechs
+Fünfzig tausend achth und ertsechs
